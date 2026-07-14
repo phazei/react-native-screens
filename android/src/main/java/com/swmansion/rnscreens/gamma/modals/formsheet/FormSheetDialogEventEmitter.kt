@@ -5,5 +5,7 @@ import com.swmansion.rnscreens.gamma.common.event.ViewAppearanceEventEmitter
 internal interface FormSheetDialogEventEmitter : ViewAppearanceEventEmitter {
     fun emitOnNativeDismissEvent()
 
+    fun emitOnNativeDismissPreventedEvent()
+
     fun emitOnDetentChanged(index: Int)
 }
